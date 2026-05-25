@@ -3,7 +3,7 @@ import numpy as np
 import onnxruntime as ort
 import os
 # Importamos la función de descarga
-from app.model_loader import download_model
+from onnx_mlops_U2.app.model_loader import download_model
 
 # Ejecutamos la descarga antes de los tests
 @pytest.fixture(scope="session", autouse=True)
